@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🤝 Community Discussions
+    url: https://github.com/FarhadMohseni/asine-feedbacks/discussions
+    about: Join community discussions about Asine
+  - name: 📚 Documentation
+    url: https://github.com/FarhadMohseni/asine-feedbacks
+    about: Read the documentation and feedback guidelines
